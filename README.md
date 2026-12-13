@@ -1,81 +1,136 @@
 <!-- HERO -->
-![Profile Banner](assets/hero.png)
+![N. V. Sowmya — Developer Portfolio](assets/main.jpeg)
 
-# Hey, I'm N. V. Sowmya 👋
+# N. V. Sowmya
 
-**Computer Science Undergraduate · Backend Engineering · Python · Applied AI**
+### Backend Engineering · Python · Applied AI
 
-Building practical software, exploring complex systems, and learning through engineering.
+Building systems, solving problems, and exploring what's possible through engineering.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/n-v-sowmya/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sowmya07484?tab=repositories)
-
----
-
-## 01 / About
-
-I'm a Computer Science undergraduate at **Stanley College of Engineering and Technology for Women, Hyderabad**.
-
-My interests are in backend engineering, algorithms, data-intensive systems, and applied AI. I enjoy understanding how things work beneath the interface — from the data structures and APIs to the decisions behind system architecture.
-
-- **Focus:** Python and backend development
-- **Interests:** Algorithms, system design and applied AI
-- **Research:** Exploring technical problems through research
-- **Achievements:** 4× Hackathon Winner · 4× Ideathon Winner
+<p align="center">
+  <a href="https://linkedin.com/in/n-v-sowmya/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sowmya07484">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 02 / Tech Stack
+## ⚡ TECHNOLOGIES
 
-**Languages**
+**PROGRAMMING LANGUAGES**
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
 [![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
 
-**Frameworks & Databases**
+**FRAMEWORKS & BACKEND**
 
 [![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://djangoproject.com)
-[![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)](https://www.django-rest-framework.org)
+[![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)](https://www.django-rest-framework.org)
+
+**DATABASES & TOOLS**
+
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
-
-**Developer Tools**
-
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 
 ---
 
-## 03 / Featured Projects
+## 🚀 SELECTED ENGINEERING PROJECTS
 
-Projects built around different engineering challenges.
+Different ideas. Different engineering challenges. One goal: building useful systems.
 
-| Project | Engineering Focus |
-|:--|:--|
-| [**SpatialEstate**](https://github.com/Sowmya07484/spatialestate) | Spatial indexing, Priority Search Trees, R-trees and search performance |
-| [**VyapaarFlow**](https://github.com/Sowmya07484/vyapaarflow) | AI-assisted order processing, product matching and inventory workflows |
-| [**CryptoTrace**](https://github.com/Sowmya07484/cryptotrace) | Blockchain transaction tracing, graph traversal and wallet risk analysis |
-| [**QuantBack**](https://github.com/Sowmya07484/QuantBack) | Historical market analysis and quantitative strategy backtesting |
+### 01 / SpatialEstate
 
----
+**SPATIAL SEARCH ENGINE & ALGORITHM RESEARCH**
 
-## 04 / Currently Exploring
+Exploring efficient property search through spatial indexing and algorithmic comparison.
 
-```python
-interests = {
-    "backend": ["Python", "Django", "REST APIs"],
-    "engineering": ["DSA", "Algorithms", "System Design"],
-    "databases": ["SQL", "Database Design", "Optimization"],
-    "exploring": ["Applied AI", "Research", "Scalable Systems"]
-}
-```
+- Priority Search Tree implementation
+- R-tree and linear-search comparison
+- Hyderabad property dataset
+- Query performance and indexing analysis
+
+`Python` `Spatial Algorithms` `PST` `R-tree`
+
+[![Explore SpatialEstate](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sowmya07484/spatialestate)
 
 ---
 
-## 05 / Let's Connect
+### 02 / VyapaarFlow
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/n-v-sowmya/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sowmya07484)
+**AI-ASSISTED ORDER INTELLIGENCE**
+
+An order-processing system designed to help small businesses convert natural-language orders into structured inventory workflows.
+
+- Product extraction and catalogue matching
+- Inventory availability checks
+- Owner approval workflow
+- Django REST backend
+
+`Python` `Django` `DRF` `Superlinked` `GLiNER2`
+
+[![Explore VyapaarFlow](https://img.shields.io/badge/EXPLORE_PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Sowmya07484/vyapaarflow)
+
+---
+
+### 03 / CryptoTrace
+
+**BLOCKCHAIN TRANSACTION INVESTIGATION**
+
+A blockchain analysis application exploring wallet relationships and transaction behaviour.
+
+- Multi-hop transaction tracing
+- Wallet relationship graph exploration
+- Entity enrichment
+- Explainable wallet risk indicators
+
+`Python` `Blockchain` `Graph Traversal` `Risk Analysis`
+
+[![Explore CryptoTrace](https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sowmya07484/cryptotrace)
+
+---
+
+### 04 / QuantBack
+
+**QUANTITATIVE STRATEGY BACKTESTING**
+
+A historical market-analysis project for exploring and evaluating rule-based trading strategies.
+
+- Moving Average Crossover
+- RSI Mean Reversion
+- Buy-and-Hold comparison
+- Historical performance evaluation
+
+`Python` `Backtesting` `Financial Data` `Quantitative Analysis`
+
+[![Explore QuantBack](https://img.shields.io/badge/EXPLORE_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sowmya07484/QuantBack)
+
+---
+
+## 👩‍💻 BEYOND THE CODE
+
+- Computer Science undergraduate at Stanley College of Engineering and Technology for Women, Hyderabad.
+- 4× Hackathon Winner · 4× Ideathon Winner.
+- Research enthusiast.
+- Interested in backend architecture, algorithms, data-intensive systems and applied AI.
+
+## 🎯 CURRENTLY EXPLORING
+
+`Backend Engineering` · `REST API Design` · `Data Structures & Algorithms` · `Database Systems` · `Applied AI`
+
+---
+
+<p align="center">
+
+### BUILD. EXPLORE. ENGINEER. IMPROVE.
+
+*Curiosity drives the ideas. Engineering brings them to life.*
+
+</p>ub.com/Sowmya07484)
 
 *Curiosity drives the ideas. Engineering brings them to life.*
