@@ -125,12 +125,7 @@ A historical market-analysis project for exploring and evaluating rule-based tra
 
 ---
 
-<p align="center">
-
-### BUILD. EXPLORE. ENGINEER. IMPROVE.
-
 *Curiosity drives the ideas. Engineering brings them to life.*
 
-</p>ub.com/Sowmya07484)
-
-*Curiosity drives the ideas. Engineering brings them to life.*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/n-v-sowmya/)
+[![GitHub](https://img.shields.io/badge/GitHub-Sowmya07484-181717?style=flat-square&logo=github)](https://github.com/Sowmya07484)
