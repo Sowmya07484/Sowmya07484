@@ -40,7 +40,7 @@ Building systems, solving problems, and exploring what's possible through engine
 
 ---
 
-## 🚀 SELECTED ENGINEERING PROJECTS
+## FEATURED PROJECTS
 
 Different ideas. Different engineering challenges. One goal: building useful systems.
 
